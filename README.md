@@ -1,44 +1,38 @@
-# Minqi Jiang (江敏祺)
+# Hi, I'm Minqi Jiang (江敏祺) 👋
 
-## English
+I am an Assistant Professor at [Shanghai University of Finance and Economics (SUFE)](https://scai.sufe.edu.cn/jmq/main.htm), where I received my Ph.D. I am also a member of [SUFE AI Lab](https://mp.weixin.qq.com/s/nFlYaUn0o73iz5nLM73qBg). My research focuses on **Anomaly Detection**, **Time-Series Forecasting**, and **Quantitative Finance**, with particular interests in weakly supervised learning, large-scale benchmarking, and automated model selection.
 
-I am an Assistant Professor at [Shanghai University of Finance and Economics (SUFE)](https://scai.sufe.edu.cn/jmq/main.htm), where I received my Ph.D. I am also a member of [SUFE AI Lab](https://mp.weixin.qq.com/s/nFlYaUn0o73iz5nLM73qBg).
-
-My research focuses on **Anomaly Detection**, **Time-Series Forecasting**, and **Quantitative Finance**, with particular interests in weakly supervised learning, large-scale benchmarking, and automated model selection.
-
-## 中文
-
-我现任[上海财经大学](https://scai.sufe.edu.cn/jmq/main.htm)助理教授，博士毕业于上海财经大学，现为 [SUFE AI Lab](https://mp.weixin.qq.com/s/nFlYaUn0o73iz5nLM73qBg) 成员。
-
-我的研究方向主要包括**异常检测**、**时序预测**与**量化金融**，具体关注弱监督学习、大规模算法评估和自动化模型选择等方向。
+我现任[上海财经大学](https://scai.sufe.edu.cn/jmq/main.htm)助理教授，博士毕业于上海财经大学，现为 [SUFE AI Lab](https://mp.weixin.qq.com/s/nFlYaUn0o73iz5nLM73qBg) 成员。我的研究方向主要包括**异常检测**、**时序预测**与**量化金融**，具体关注弱监督学习、大规模算法评估和自动化模型选择等方向。
 
 ---
 
-## Selected Publications / 代表性论文
+## 📚 Selected Publications
 
-| Title / 论文 | Research Direction / 研究方向 | Venue / 会议或期刊 | Links / 链接 |
+| Title | Research Direction | Venue | Links |
 |---|---|---|---|
-| Beyond Holistic Models: Systematic Component-level Benchmarking of Deep Multivariate Time-Series Forecasting | Time-Series Forecasting / 时序预测 | KDD 2026 | [Paper](https://doi.org/10.1145/3770855.3817551) · [Code](https://github.com/SUFE-AILAB/TSCOMP) |
-| Rethinking Weak Supervision in Anomaly Detection: A Comprehensive Benchmark | Weakly Supervised Anomaly Detection / 弱监督异常检测 | KDD 2026 | [Paper](https://doi.org/10.1145/3770855.3817536) · [Code](https://github.com/SUFE-AILAB/WSADBench) |
-| LENS-AD: Organizing LLM Knowledge for Few-Shot Tabular Anomaly Detection | Few-Shot Tabular Anomaly Detection / 少样本表格异常检测 | ICLR 2027 | — |
-| Reconstruction-Based Sobolev Supervision for Time Series Forecasting | Time-Series Forecasting / 时序预测 | AAAI 2027 | [Paper](https://arxiv.org/pdf/2612.05039) · [Code](https://github.com/ChongERxhc/SobolevLoss) |
-| ADGym: Design Choices for Deep Anomaly Detection | Anomaly Detection / 异常检测 | NeurIPS 2023 | [Paper](https://arxiv.org/pdf/2309.15376) · [Code](https://github.com/Minqi824/ADGym) |
-| Anomaly Detection with Score Distribution Discrimination | Anomaly Detection / 异常检测 | KDD 2023 | [Paper](https://dl.acm.org/doi/10.1145/3580305.3599258) · [Code](https://github.com/Minqi824/Overlap) |
-| ADBench: Anomaly Detection Benchmark | Anomaly Detection / 异常检测 | NeurIPS 2022 | [Paper](https://openreview.net/forum?id=foA_SFQ9zo0) · [Code](https://github.com/Minqi824/ADBench) |
-| How Close is ChatGPT to Human Experts? Comparison Corpus, Evaluation, and Detection | Natural Language Processing / 自然语言处理 | IJCAI 2023 LLM Workshop | [Paper](https://arxiv.org/pdf/2301.07597) · [Code](https://github.com/Hello-SimpleAI/chatgpt-comparison-detection) |
-| An Improved Stacking Framework for Predicting Stock Price Index Direction | Quantitative Finance / 量化金融 | Economic Computation & Economic Cybernetics Studies & Research | [Paper](https://web.s.ebscohost.com/abstract?direct=true&profile=ehost&scope=site&authtype=crawler&jrnl=0424267X&AN=139043153&h=ggCvHvtJmIlD0UKxuOy5bIVMJASAG%2f4%2f4xJyGB3KmvaLYF6NH9pFNkD2pOCNlyypD5NyEs7ABzOJUQeezqKH5A%3d%3d&crl=c&resultNs=AdminWebAuth&resultLocal=ErrCrlNotAuth&crlhashurl=login.aspx%3fdirect%3dtrue%26profile%3dehost%26scope%3dsite%26authtype%3dcrawler%26jrnl%3d0424267X%26AN%3d139043153) |
-| An Improved Stacking Framework for Stock Index Prediction by Leveraging Tree-Based Ensemble Models and Deep Learning Algorithms | Quantitative Finance / 量化金融 | Physica A: Statistical Mechanics and its Applications | [Paper](https://www.sciencedirect.com/science/article/pii/S0378437119313093) |
-| An Extended Regularized Kalman Filter Based on Genetic Algorithm: Application to Dynamic Asset Pricing Models | Quantitative Finance / 量化金融 | The Quarterly Review of Economics and Finance | [Paper](https://www.sciencedirect.com/science/article/pii/S1062976920301757) |
+| LENS-AD: Organizing LLM Knowledge for Few-Shot Tabular Anomaly Detection | Few-Shot Tabular Anomaly Detection | ICLR 2027 | — |
+| Reconstruction-Based Sobolev Supervision for Time Series Forecasting | Time-Series Forecasting | AAAI 2027 | [Paper](https://arxiv.org/pdf/2612.05039) · [Code](https://github.com/ChongERxhc/SobolevLoss) |
+| Beyond Holistic Models: Systematic Component-level Benchmarking of Deep Multivariate Time-Series Forecasting | Time-Series Forecasting | KDD 2026 | [Paper](https://doi.org/10.1145/3770855.3817551) · [Code](https://github.com/SUFE-AILAB/TSCOMP) |
+| Rethinking Weak Supervision in Anomaly Detection: A Comprehensive Benchmark | Weakly Supervised Anomaly Detection | KDD 2026 | [Paper](https://doi.org/10.1145/3770855.3817536) · [Code](https://github.com/SUFE-AILAB/WSADBench) |
+| ADGym: Design Choices for Deep Anomaly Detection | Anomaly Detection | NeurIPS 2023 | [Paper](https://arxiv.org/pdf/2309.15376) · [Code](https://github.com/Minqi824/ADGym) |
+| Anomaly Detection with Score Distribution Discrimination | Anomaly Detection | KDD 2023 | [Paper](https://dl.acm.org/doi/10.1145/3580305.3599258) · [Code](https://github.com/Minqi824/Overlap) |
+| How Close is ChatGPT to Human Experts? Comparison Corpus, Evaluation, and Detection | Natural Language Processing | IJCAI 2023 LLM Workshop | [Paper](https://arxiv.org/pdf/2301.07597) · [Code](https://github.com/Hello-SimpleAI/chatgpt-comparison-detection) |
+| ADBench: Anomaly Detection Benchmark | Anomaly Detection | NeurIPS 2022 | [Paper](https://openreview.net/forum?id=foA_SFQ9zo0) · [Code](https://github.com/Minqi824/ADBench) |
+| An Extended Regularized Kalman Filter Based on Genetic Algorithm: Application to Dynamic Asset Pricing Models | Quantitative Finance | The Quarterly Review of Economics and Finance, 2021 | [Paper](https://www.sciencedirect.com/science/article/pii/S1062976920301757) |
+| An Improved Stacking Framework for Stock Index Prediction by Leveraging Tree-Based Ensemble Models and Deep Learning Algorithms | Quantitative Finance | Physica A: Statistical Mechanics and its Applications, 2020 | [Paper](https://www.sciencedirect.com/science/article/pii/S0378437119313093) |
+| An Improved Stacking Framework for Predicting Stock Price Index Direction | Quantitative Finance | Economic Computation & Economic Cybernetics Studies & Research, 2019 | [Paper](https://web.s.ebscohost.com/abstract?direct=true&profile=ehost&scope=site&authtype=crawler&jrnl=0424267X&AN=139043153&h=ggCvHvtJmIlD0UKxuOy5bIVMJASAG%2f4%2f4xJyGB3KmvaLYF6NH9pFNkD2pOCNlyypD5NyEs7ABzOJUQeezqKH5A%3d%3d&crl=c&resultNs=AdminWebAuth&resultLocal=ErrCrlNotAuth&crlhashurl=login.aspx%3fdirect%3dtrue%26profile%3dehost%26scope%3dsite%26authtype%3dcrawler%26jrnl%3d0424267X%26AN%3d139043153) |
 
 ---
 
-## Links / 相关链接
+## 🔗 Links
 
-- [Faculty Profile / 教师主页](https://scai.sufe.edu.cn/jmq/main.htm)
-- [Personal Website / 个人主页](https://minqi824.github.io/)
+- [Faculty Profile](https://scai.sufe.edu.cn/jmq/main.htm)
+- [Personal Website](https://minqi824.github.io/)
 - [Google Scholar](https://scholar.google.com/citations?user=OBdS69UAAAAJ&hl=en)
 - [知乎](https://www.zhihu.com/people/jiang-min-qi-56)
 
-## GitHub Stats / GitHub 统计
+## 📊 GitHub Stats
 
-[![Total GitHub stars](https://img.shields.io/github/stars/Minqi824?label=Total%20stars&logo=github)](https://github.com/Minqi824?tab=repositories)
+[![Minqi Jiang's GitHub stats](https://github-stats-extended.vercel.app/api?username=Minqi824&show_icons=true&hide_border=true&number_format=long&include_all_commits=true&theme=transparent&exclude_repo=chatgpt-comparison-detection,SOTA-Deep-Anomaly-Detection,DLwithPyTorch,ICML2022-FEDformer,Transformers-for-Natural-Language-Processing,anomaly-detection-resources,gym,paper-reading,stockpredictionai)](https://github.com/Minqi824?tab=repositories)
+
+Stars are counted across my own public repositories, excluding forks.
