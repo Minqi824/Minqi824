@@ -62,11 +62,11 @@ I am an Assistant Professor at [Shanghai University of Finance and Economics (SU
   <tr>
     <td width="50%" align="center">
       <a href="https://town.sufeailabtown.dpdns.org/"><strong>🏘️ SUFE AI Lab Town / 课题组小镇</strong></a><br>
-      <a href="https://town.sufeailabtown.dpdns.org/"><img src="https://raw.githubusercontent.com/Minqi824/Minqi824.github.io/gh-pages/assets/lab-town.png" alt="SUFE AI Lab Town" width="100%" /></a>
+      <a href="https://town.sufeailabtown.dpdns.org/"><img src="https://raw.githubusercontent.com/Minqi824/Minqi824/main/profile/lab-town.png" alt="SUFE AI Lab Town" width="100%" /></a>
     </td>
     <td width="50%" align="center">
       <a href="https://shoutan.molifund.com/stock_crypto/"><strong>📈 Quantitative Finance Platform / 量化平台</strong></a><br>
-      <a href="https://shoutan.molifund.com/stock_crypto/"><img src="https://raw.githubusercontent.com/Minqi824/Minqi824.github.io/gh-pages/assets/quant-platform.png" alt="Quantitative Finance Platform" width="100%" /></a>
+      <a href="https://shoutan.molifund.com/stock_crypto/"><img src="https://raw.githubusercontent.com/Minqi824/Minqi824/main/profile/quant-platform.png" alt="Quantitative Finance Platform" width="100%" /></a>
     </td>
   </tr>
 </table>
